@@ -1,0 +1,567 @@
+{
+  "name": "Morocco",
+  "slug": "morocco",
+  "iso2": "MA",
+  "accent": "#C1272D",
+  "capital": "Rabat",
+  "officialName": "Kingdom of Morocco",
+  "tagline": "Rabat desks under King Mohammed VI and Head of Government El Mansouri",
+  "population": "≈38 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Arabic",
+    "Tamazight",
+    "French"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "AMO health coverage written for Health and Social Protection",
+    "Massar school steps written for National Education",
+    "Region and province routing for Rabat, Casablanca, and Tangier"
+  ],
+  "priorityServices": [
+    "health-social-protection",
+    "national-education",
+    "higher-education",
+    "economy-finance",
+    "interior",
+    "agriculture-fisheries"
+  ],
+  "nationalFocus": "Naming the new Head of Government, and routing AMO, Massar, and tax files to the Rabat ministry that holds them.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Province or prefecture",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Rabat-Salé-Kénitra",
+        "districts": [
+          {
+            "name": "Rabat",
+            "areas": [
+              "Hassan",
+              "Agdal",
+              "Yacoub El Mansour"
+            ]
+          },
+          {
+            "name": "Salé",
+            "areas": [
+              "Bab Lamrissa",
+              "Tabriquet",
+              "Bettana"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Casablanca-Settat",
+        "districts": [
+          {
+            "name": "Casablanca",
+            "areas": [
+              "Anfa",
+              "Maârif",
+              "Sidi Belyout"
+            ]
+          },
+          {
+            "name": "Mohammedia",
+            "areas": [
+              "Mohammedia",
+              "Ain Harrouda",
+              "Beni Yakhlef"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fès-Meknès",
+        "districts": [
+          {
+            "name": "Fès",
+            "areas": [
+              "Fès El Bali",
+              "Zouagha",
+              "Saiss"
+            ]
+          },
+          {
+            "name": "Meknès",
+            "areas": [
+              "Hamria",
+              "Ville Nouvelle",
+              "Toulal"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Marrakech-Safi",
+        "districts": [
+          {
+            "name": "Marrakech",
+            "areas": [
+              "Medina",
+              "Guéliz",
+              "Hivernage"
+            ]
+          },
+          {
+            "name": "Safi",
+            "areas": [
+              "Safi",
+              "Tleta",
+              "Jamaa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tanger-Tétouan-Al Hoceïma",
+        "districts": [
+          {
+            "name": "Tanger-Assilah",
+            "areas": [
+              "Tanger Médina",
+              "Malabata",
+              "Beni Makada"
+            ]
+          },
+          {
+            "name": "Tétouan",
+            "areas": [
+              "Tétouan",
+              "Martil",
+              "M'diq"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Souss-Massa",
+        "districts": [
+          {
+            "name": "Agadir Ida-Outanane",
+            "areas": [
+              "Agadir",
+              "Anza",
+              "Tikiouine"
+            ]
+          },
+          {
+            "name": "Inezgane-Aït Melloul",
+            "areas": [
+              "Inezgane",
+              "Aït Melloul",
+              "Dcheira"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. The King chairs the Council of Ministers. The Head of Government, appointed from the largest party in the House of Representatives, leads the Council of Government.",
+  "executive": "King Mohammed VI is head of state. Fatima Ezzahra El Mansouri has been Head of Government since 29 September 2026. Verified 2 December 2026. The detailed new portfolio table was not filled on the government page retrieved that day. The ministries below are the institutions that have been administering resident services.",
+  "repoDescription": "Morocco citizen desk for Head of Government Fatima Ezzahra El Mansouri, the Ministry of Health and Social Protection, and National Education in Rabat.",
+  "sources": [
+    "https://www.cg.gov.ma/",
+    "https://en.wikipedia.org/wiki/Government_of_Morocco"
+  ],
+  "ministries": [
+    {
+      "slug": "health-social-protection",
+      "name": "Ministry of Health and Social Protection",
+      "icon": "Stethoscope",
+      "description": "Health and Social Protection runs public hospitals and the AMO compulsory health-insurance schemes.",
+      "services": [
+        {
+          "name": "AMO registration",
+          "description": "A resident checks registration in an AMO health-insurance scheme Residents of Morocco file this with Ministry of Health and Social Protection."
+        },
+        {
+          "name": "Public hospital file",
+          "description": "A patient opens a file at a public hospital Residents of Morocco file this with Ministry of Health and Social Protection."
+        },
+        {
+          "name": "Vaccination booklet",
+          "description": "A health center updates a child's vaccination booklet Residents of Morocco file this with Ministry of Health and Social Protection."
+        }
+      ],
+      "commonIssues": [
+        "In Morocco, which counter accepts AMO registration when the applicant lives outside the main city",
+        "A Public hospital file file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Vaccination booklet after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the AMO registration packet, matching the civil identity record.",
+        "Scan Public hospital file supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "AMO registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident checks registration in an AMO health-insurance scheme Residents of Morocco file this with Ministry of Health and Social Protection."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the AMO registration form must match the identity document Morocco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge AMO registration at Ministry of Health and Social Protection and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "national-education",
+      "name": "Ministry of National Education, Preschool and Sports",
+      "icon": "GraduationCap",
+      "description": "National Education, Preschool and Sports runs public schools and the Massar system.",
+      "services": [
+        {
+          "name": "Massar school file",
+          "description": "Parents follow a pupil's file in the Massar system Residents of Morocco file this with Ministry of National Education, Preschool and Sports."
+        },
+        {
+          "name": "School place",
+          "description": "Parents seek a place in a public school Residents of Morocco file this with Ministry of National Education, Preschool and Sports."
+        },
+        {
+          "name": "Baccalaureate result",
+          "description": "A candidate requests a baccalaureate result Residents of Morocco file this with Ministry of National Education, Preschool and Sports."
+        }
+      ],
+      "commonIssues": [
+        "In Morocco, which counter accepts Massar school file when the applicant lives outside the main city",
+        "A School place file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Baccalaureate result after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Massar school file packet, matching the civil identity record.",
+        "Scan School place supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Massar school file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents follow a pupil's file in the Massar system Residents of Morocco file this with Ministry of National Education, Preschool and Sports."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Massar school file form must match the identity document Morocco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Massar school file at Ministry of National Education, Preschool and Sports and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "higher-education",
+      "name": "Ministry of Higher Education, Scientific Research and Innovation",
+      "icon": "University",
+      "description": "Higher Education runs university admission and degree recognition Residents of Morocco use Ministry of Higher Education, Scientific Research and Innovation for this work.",
+      "services": [
+        {
+          "name": "University registration",
+          "description": "An admitted student registers at a public university Residents of Morocco file this with Ministry of Higher Education, Scientific Research and Innovation."
+        },
+        {
+          "name": "Degree equivalence",
+          "description": "A graduate asks for equivalence of a foreign degree Residents of Morocco file this with Ministry of Higher Education, Scientific Research and Innovation."
+        },
+        {
+          "name": "Doctoral seat",
+          "description": "A candidate reads a public doctoral call Residents of Morocco file this with Ministry of Higher Education, Scientific Research and Innovation."
+        }
+      ],
+      "commonIssues": [
+        "In Morocco, which counter accepts University registration when the applicant lives outside the main city",
+        "A Degree equivalence file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Doctoral seat after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the University registration packet, matching the civil identity record.",
+        "Scan Degree equivalence supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "University registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An admitted student registers at a public university Residents of Morocco file this with Ministry of Higher Education, Scientific Research and Innovation."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the University registration form must match the identity document Morocco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge University registration at Ministry of Higher Education, Scientific Research and Innovation and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "economy-finance",
+      "name": "Ministry of Economy and Finance",
+      "icon": "Banknote",
+      "description": "Economy and Finance oversees the tax directorate and customs Residents of Morocco use Ministry of Economy and Finance for this work.",
+      "services": [
+        {
+          "name": "Tax identifier",
+          "description": "A person or business obtains the identifiant fiscal Residents of Morocco file this with Ministry of Economy and Finance."
+        },
+        {
+          "name": "Income declaration",
+          "description": "A taxpayer files the income declaration Residents of Morocco file this with Ministry of Economy and Finance."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "An importer files a customs declaration Residents of Morocco file this with Ministry of Economy and Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Morocco, which counter accepts Tax identifier when the applicant lives outside the main city",
+        "A Income declaration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Customs declaration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Tax identifier packet, matching the civil identity record.",
+        "Scan Income declaration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Tax identifier",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person or business obtains the identifiant fiscal Residents of Morocco file this with Ministry of Economy and Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Tax identifier form must match the identity document Morocco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Tax identifier at Ministry of Economy and Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior",
+      "icon": "Shield",
+      "description": "The Interior keeps civil status and supervises regions, provinces, and communes.",
+      "services": [
+        {
+          "name": "Civil status extract",
+          "description": "A person requests a civil-status extract Residents of Morocco file this with Ministry of the Interior."
+        },
+        {
+          "name": "National identity card",
+          "description": "Citizens apply for the national identity card Residents of Morocco file this with Ministry of the Interior."
+        },
+        {
+          "name": "Residence certificate",
+          "description": "A commune confirms residence Residents of Morocco file this with Ministry of the Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Morocco, which counter accepts Civil status extract when the applicant lives outside the main city",
+        "A National identity card file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Residence certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Civil status extract packet, matching the civil identity record.",
+        "Scan National identity card supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Civil status extract",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person requests a civil-status extract Residents of Morocco file this with Ministry of the Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Civil status extract form must match the identity document Morocco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Civil status extract at Ministry of the Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-fisheries",
+      "name": "Ministry of Agriculture, Maritime Fisheries, Rural Development, Water and Forests",
+      "icon": "Fish",
+      "description": "This ministry covers farms, sea fisheries, and forests Residents of Morocco use Ministry of Agriculture, Maritime Fisheries, Rural Development, Water and Forests for this work.",
+      "services": [
+        {
+          "name": "Farmer card",
+          "description": "A farmer updates the farmer card Residents of Morocco file this with Ministry of Agriculture, Maritime Fisheries, Rural Development, Water and Forests."
+        },
+        {
+          "name": "Fishing licence",
+          "description": "A fisher renews a fishing licence Residents of Morocco file this with Ministry of Agriculture, Maritime Fisheries, Rural Development, Water and Forests."
+        },
+        {
+          "name": "Forest permit query",
+          "description": "A user asks whether a forest permit is required Residents of Morocco file this with Ministry of Agriculture, Maritime Fisheries, Rural Development, Water and Forests."
+        }
+      ],
+      "commonIssues": [
+        "In Morocco, which counter accepts Farmer card when the applicant lives outside the main city",
+        "A Fishing licence file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Forest permit query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farmer card packet, matching the civil identity record.",
+        "Scan Fishing licence supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farmer card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer updates the farmer card Residents of Morocco file this with Ministry of Agriculture, Maritime Fisheries, Rural Development, Water and Forests."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farmer card form must match the identity document Morocco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farmer card at Ministry of Agriculture, Maritime Fisheries, Rural Development, Water and Forests and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "equipment-water",
+      "name": "Ministry of Equipment and Water",
+      "icon": "Anchor",
+      "description": "Equipment and Water covers roads, ports, and water policy Residents of Morocco use Ministry of Equipment and Water for this work.",
+      "services": [
+        {
+          "name": "Water connection",
+          "description": "A household applies for a water connection Residents of Morocco file this with Ministry of Equipment and Water."
+        },
+        {
+          "name": "Road damage report",
+          "description": "A commune reports a failed national road Residents of Morocco file this with Ministry of Equipment and Water."
+        },
+        {
+          "name": "Port paper",
+          "description": "A ship agent asks which port paper is required Residents of Morocco file this with Ministry of Equipment and Water."
+        }
+      ],
+      "commonIssues": [
+        "In Morocco, which counter accepts Water connection when the applicant lives outside the main city",
+        "A Road damage report file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Port paper after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Water connection packet, matching the civil identity record.",
+        "Scan Road damage report supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Water connection",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for a water connection Residents of Morocco file this with Ministry of Equipment and Water."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Water connection form must match the identity document Morocco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Water connection at Ministry of Equipment and Water and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "solidarity",
+      "name": "Ministry of Solidarity, Social Integration and the Family",
+      "icon": "HandHeart",
+      "description": "This ministry runs social support programs for families Residents of Morocco use Ministry of Solidarity, Social Integration and the Family for this work.",
+      "services": [
+        {
+          "name": "Direct social support",
+          "description": "A household asks about direct social support Residents of Morocco file this with Ministry of Solidarity, Social Integration and the Family."
+        },
+        {
+          "name": "Widow support file",
+          "description": "A widow asks how a support file is opened Residents of Morocco file this with Ministry of Solidarity, Social Integration and the Family."
+        },
+        {
+          "name": "Disability card",
+          "description": "A person asks about a disability card Residents of Morocco file this with Ministry of Solidarity, Social Integration and the Family."
+        }
+      ],
+      "commonIssues": [
+        "In Morocco, which counter accepts Direct social support when the applicant lives outside the main city",
+        "A Widow support file file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Disability card after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Direct social support packet, matching the civil identity record.",
+        "Scan Widow support file supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Direct social support",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household asks about direct social support Residents of Morocco file this with Ministry of Solidarity, Social Integration and the Family."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Direct social support form must match the identity document Morocco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Direct social support at Ministry of Solidarity, Social Integration and the Family and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
